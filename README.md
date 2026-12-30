@@ -1,5 +1,7 @@
 ## **You Need your own Game EXE that has the ACE Anti-Cheat Disabled**
 
+**Only for Use with the Game "Blue Protocol Star Resonance"**
+
 **This Project is only for the Mod Loader/Launcher: [**StellarProtocol/StellarResonanceModSystem**](https://github.com/StellarProtocol/StellarResonanceModSystem)**
 
 This Project is basicly a Metadata Dumper based on [**rushkii/StarResonanceMetadata**](https://github.com/rushkii/StarResonanceMetadata)
