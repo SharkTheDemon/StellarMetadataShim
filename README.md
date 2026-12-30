@@ -4,9 +4,9 @@
 
 **This Project is only for the Mod Loader/Launcher: [**StellarProtocol/StellarResonanceModSystem**](https://github.com/StellarProtocol/StellarResonanceModSystem)**
 
-This Project is basicly a Metadata Dumper based on [**rushkii/StarResonanceMetadata**](https://github.com/rushkii/StarResonanceMetadata)
+Metadata Dumper thst this Project is based on: [**rushkii/StarResonanceMetadata**](https://github.com/rushkii/StarResonanceMetadata)
 
-This Project is a Simple DLL that gets the Proper "Global-Metadata.dat" file for the Game "BPSR"
+Simple DLL that gets the Proper "Global-Metadata.dat" file for the Game "BPSR"
 
 the Compiled Version is in the **"BepInEx/core"** or in the **Releases** tab, just put it in the same folder as it is in in this Github
 
