@@ -4,7 +4,7 @@
 
 **This Project is only for the Mod Loader/Launcher: [**StellarProtocol/StellarResonanceModSystem**](https://github.com/StellarProtocol/StellarResonanceModSystem)**
 
-Metadata Dumper thst this Project is based on: [**rushkii/StarResonanceMetadata**](https://github.com/rushkii/StarResonanceMetadata)
+Metadata Dumper that this Project is based on: [**rushkii/StarResonanceMetadata**](https://github.com/rushkii/StarResonanceMetadata)
 
 Simple DLL that gets the Proper "Global-Metadata.dat" file for the Game "BPSR"
 
